@@ -280,7 +280,7 @@ html[data-rv-mode="after"] .rv-tag-new,
 html[data-rv-mode="after"] .rv-note {
   display: none !important;
 }
-html[data-rv-mode="after"] .rv-chg,
+html[data-rv-mode="after"] .rv-chg:not(.rv-chg-li),
 html[data-rv-mode="after"] .rv-chg-inline {
   border: none !important;
   background: transparent !important;
@@ -292,12 +292,13 @@ html[data-rv-mode="after"] .rv-chg-inline {
 html[data-rv-mode="after"] li.rv-chg-li {
   border: none !important;
   background: transparent !important;
-  padding-top: 0 !important;
-  padding-right: 0 !important;
-  padding-bottom: 0 !important;
+  padding: 0 !important;
   margin: 0 !important;
   box-shadow: none !important;
   outline: none !important;
+}
+html[data-rv-mode="after"] .clean-list li.rv-chg-li {
+  padding-left: 18px !important;
 }
 html[data-rv-mode="after"] li.rv-chg-li .rv-new,
 html[data-rv-mode="before"] li.rv-chg-li .rv-old {
@@ -328,7 +329,7 @@ html[data-rv-mode="before"] .rv-note,
 html[data-rv-mode="before"] .rv-meta-chip {
   display: none !important;
 }
-html[data-rv-mode="before"] .rv-chg,
+html[data-rv-mode="before"] .rv-chg:not(.rv-chg-li),
 html[data-rv-mode="before"] .rv-chg-inline {
   border: none !important;
   background: transparent !important;
@@ -340,12 +341,13 @@ html[data-rv-mode="before"] .rv-chg-inline {
 html[data-rv-mode="before"] li.rv-chg-li {
   border: none !important;
   background: transparent !important;
-  padding-top: 0 !important;
-  padding-right: 0 !important;
-  padding-bottom: 0 !important;
+  padding: 0 !important;
   margin: 0 !important;
   box-shadow: none !important;
   outline: none !important;
+}
+html[data-rv-mode="before"] .clean-list li.rv-chg-li {
+  padding-left: 18px !important;
 }
 html[data-rv-mode="before"] .rv-old {
   display: block;
