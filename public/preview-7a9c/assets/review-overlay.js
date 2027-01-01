@@ -75,10 +75,24 @@
     window.scrollTo({ top, behavior: 'smooth' });
   }
 
+  function revealIfHidden(el) {
+    let node = el;
+    while (node && node !== document.body) {
+      if (node.hasAttribute && node.hasAttribute('hidden')) {
+        node.removeAttribute('hidden');
+      }
+      if (node.classList && node.classList.contains('filtered-out')) {
+        node.classList.remove('filtered-out');
+      }
+      node = node.parentElement;
+    }
+  }
+
   function focusChange(idx) {
     if (!changes.length) return;
     curIdx = ((idx % changes.length) + changes.length) % changes.length;
     const el = changes[curIdx];
+    revealIfHidden(el);
     if (html.getAttribute('data-rv-mode') === 'after' && !el.querySelector('.rv-new')) {
       setMode('diff', false);
     }
@@ -194,6 +208,7 @@
         || changes.find((el) => (el.dataset.rvCode || '').startsWith(code));
     }
     if (target) {
+      revealIfHidden(target);
       setMode('diff', false);
       const idx = changes.indexOf(target);
       if (idx !== -1) {
@@ -201,6 +216,7 @@
         if (sel) sel.value = String(idx);
       }
       setTimeout(() => {
+        revealIfHidden(target);
         scrollToTarget(target);
         pulseEl(target);
       }, isInitial ? 120 : 40);

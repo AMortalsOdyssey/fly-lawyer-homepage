@@ -281,11 +281,20 @@ html[data-rv-mode="after"] .rv-note {
   display: none !important;
 }
 html[data-rv-mode="after"] .rv-chg,
-html[data-rv-mode="after"] .rv-chg-inline,
-html[data-rv-mode="after"] li.rv-chg-li {
+html[data-rv-mode="after"] .rv-chg-inline {
   border: none !important;
   background: transparent !important;
   padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+html[data-rv-mode="after"] li.rv-chg-li {
+  border: none !important;
+  background: transparent !important;
+  padding-top: 0 !important;
+  padding-right: 0 !important;
+  padding-bottom: 0 !important;
   margin: 0 !important;
   box-shadow: none !important;
   outline: none !important;
@@ -320,11 +329,20 @@ html[data-rv-mode="before"] .rv-meta-chip {
   display: none !important;
 }
 html[data-rv-mode="before"] .rv-chg,
-html[data-rv-mode="before"] .rv-chg-inline,
-html[data-rv-mode="before"] li.rv-chg-li {
+html[data-rv-mode="before"] .rv-chg-inline {
   border: none !important;
   background: transparent !important;
   padding: 0 !important;
+  margin: 0 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+html[data-rv-mode="before"] li.rv-chg-li {
+  border: none !important;
+  background: transparent !important;
+  padding-top: 0 !important;
+  padding-right: 0 !important;
+  padding-bottom: 0 !important;
   margin: 0 !important;
   box-shadow: none !important;
   outline: none !important;
@@ -572,6 +590,50 @@ html[data-rv-mode="before"] .hero h1 .rv-chg {
 .rv-pill-p1 { background: #dbeafe; color: #1d4ed8; }
 .rv-pill-p2 { background: #f1f5f9; color: #475569; }
 .rv-pill-l2 { background: #fef3c7; color: #92400e; }
+.rv-pill-done { background: #dcfce7; color: #166534; }
+.rv-delta-banner {
+  background: linear-gradient(135deg, #f0fdf4 0%, #eff6ff 100%);
+  border: 1px solid rgba(22, 163, 74, 0.28);
+  border-left: 5px solid #16a34a;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 18px;
+}
+.rv-delta-banner h2 {
+  margin: 0 0 8px;
+  font-size: 16.5px;
+  color: #14532d;
+}
+.rv-delta-banner p,
+.rv-delta-banner li {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #1e293b;
+}
+.rv-delta-banner ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+}
+.rv-delta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+.rv-delta-col {
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+.rv-delta-col h3 {
+  margin: 0 0 5px;
+  font-size: 13.2px;
+  color: #0f172a;
+}
+@media (max-width: 900px) {
+  .rv-delta-grid { grid-template-columns: 1fr; }
+}
 .rv-hub-item h3 { margin: 2px 0 0; font-size: 15px; color: #0f172a; }
 .rv-hub-item p { margin: 0; font-size: 12.6px; color: #475569; line-height: 1.55; }
 .rv-hub-actions { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 4px; }
