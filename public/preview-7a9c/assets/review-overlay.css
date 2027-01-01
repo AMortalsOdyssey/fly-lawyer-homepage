@@ -290,6 +290,10 @@ html[data-rv-mode="after"] li.rv-chg-li {
   box-shadow: none !important;
   outline: none !important;
 }
+html[data-rv-mode="after"] li.rv-chg-li .rv-new,
+html[data-rv-mode="before"] li.rv-chg-li .rv-old {
+  display: inline !important;
+}
 html[data-rv-mode="after"] .rv-new {
   display: block;
   background: transparent !important;
