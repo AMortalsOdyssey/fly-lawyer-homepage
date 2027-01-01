@@ -37,7 +37,7 @@ const articleSchema = buildArticleSchema({
       <article class="article-shell">
         <span class="article-kicker">{entry.data.category}</span>
         <h1>{entry.data.title}</h1>
-        <ArticleMeta creditLabel="编辑整理" credits={[entry.data.editor]} date={entry.data.pubDate} />
+        <ArticleMeta date={entry.data.pubDate} />
         <div class="article-body"><Content /></div>
         {entry.data.sourceUrl && (
           <p class="article-source"><a href={entry.data.sourceUrl} target="_blank" rel="noopener noreferrer">原文来源</a></p>
