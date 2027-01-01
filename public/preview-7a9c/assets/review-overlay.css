@@ -269,6 +269,10 @@ li.rv-chg-li {
 }
 
 /* Mode: AFTER (Clean final version) */
+.filtered-out, [hidden] { display: none !important; }
+.rv-chg ul.clean-list { margin: 0; padding: 0; }
+.rv-chg ul.clean-list li { list-style: none; }
+li.rv-chg-li { list-style-position: outside; }
 html[data-rv-mode="after"] .rv-old,
 html[data-rv-mode="after"] .rv-badge,
 html[data-rv-mode="after"] .rv-tag-old,
