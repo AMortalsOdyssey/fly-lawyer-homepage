@@ -16,19 +16,78 @@ import { profile } from "@/data/profile";
   <section class="section">
     <div class="container">
       <div class="contact-panel">
-        <p><strong>律师：</strong>{profile.name}</p>
-        <p><strong>执业证号：</strong>{profile.licenseNumber}</p>
-        <p><strong>职务：</strong>{profile.title}</p>
-        <p><strong>邮箱：</strong><a href={`mailto:${profile.email}`}>{profile.email}</a></p>
-        <p><strong>电话：</strong><a href={`tel:${profile.phone}`}>{profile.phone}</a></p>
-        <p><strong>律所电话：</strong><a href={`tel:${profile.firmPhone}`}>{profile.firmPhone}</a></p>
-        <p><strong>办公地址：</strong>{profile.address}</p>
-        <p>
-          <strong>律所官方信息页：</strong>
-          <a class="text-link" href={profile.officialProfileUrl} target="_blank" rel="noopener noreferrer">查看方丽英律师官方介绍</a>
-        </p>
+        <div class="contact-layout">
+          <div class="contact-details">
+            <p><strong>律师：</strong>{profile.name}</p>
+            <p><strong>执业证号：</strong>{profile.licenseNumber}</p>
+            <p><strong>职务：</strong>{profile.title}</p>
+            <p><strong>邮箱：</strong><a href={`mailto:${profile.email}`}>{profile.email}</a></p>
+            <p><strong>电话：</strong><a href={`tel:${profile.phone}`}>{profile.phone}</a></p>
+            <p><strong>律所电话：</strong><a href={`tel:${profile.firmPhone}`}>{profile.firmPhone}</a></p>
+            <p><strong>办公地址：</strong>{profile.address}</p>
+            <p>
+              <strong>律所官方信息页：</strong>
+              <a class="text-link" href={profile.officialProfileUrl} target="_blank" rel="noopener noreferrer">查看方丽英律师官方介绍</a>
+            </p>
+          </div>
+          <div class="contact-wechat" aria-label="工作微信扫码咨询">
+            <div class="contact-wechat-frame">
+              <img src={profile.wechatQr} alt={`${profile.name}律师工作微信二维码`} width="160" height="160" loading="lazy" decoding="async" />
+            </div>
+            <p class="contact-wechat-title">工作微信扫码咨询</p>
+            <p class="contact-wechat-sub">微信号：{profile.wechatId}</p>
+            <button type="button" class="author-card-copy" data-copy-wechat={profile.wechatId}>复制微信号</button>
+          </div>
+        </div>
         <p class="contact-disclaimer">{profile.disclaimer}</p>
       </div>
     </div>
   </section>
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll("[data-copy-wechat]");
+    buttons.forEach((btn) => {
+      if (btn.getAttribute("data-copy-bound") === "true") return;
+      btn.setAttribute("data-copy-bound", "true");
+      btn.addEventListener("click", async () => {
+        const value = btn.getAttribute("data-copy-wechat") || "";
+        const originalText = btn.textContent || "复制微信号";
+        let copied = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(value);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = value;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            const legacyCopy = Reflect.get(document, "execCommand");
+            if (typeof legacyCopy === "function") {
+              copied = Boolean(legacyCopy.call(document, "copy"));
+            }
+            document.body.removeChild(ta);
+          } catch {
+            copied = false;
+          }
+        }
+        btn.textContent = copied ? "已复制微信号" : value;
+        btn.classList.toggle("is-copied", copied);
+        window.setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove("is-copied");
+        }, 2000);
+      });
+    });
+  })();
+</script>

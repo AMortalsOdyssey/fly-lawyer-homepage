@@ -1,0 +1,90 @@
+---
+import { profile } from "@/data/profile";
+---
+
+<aside class="author-card" aria-label="律师联系方式名片">
+  <div class="author-card-header">
+    <div class="author-card-avatar">
+      <img src="/assets/fangliying-portrait.png" alt={`${profile.name}律师职业形象照`} width="76" height="76" loading="lazy" decoding="async" />
+    </div>
+    <div class="author-card-identity">
+      <div class="author-card-head">
+        <strong>{profile.name}律师</strong>
+        <span class="author-card-badge">高级合伙人 · 副主任</span>
+      </div>
+      <p class="author-card-org">{profile.firm} · 婚姻家庭法律专业委员会主任</p>
+      <p class="author-card-license">执业证号：{profile.licenseNumber}</p>
+    </div>
+  </div>
+  <div class="author-card-body">
+    <div class="author-card-info">
+      <p class="author-card-focus"><span>专注领域：</span>{profile.cardFocus}</p>
+      <div class="author-card-contacts">
+        <p class="author-card-contact-row">
+          <span class="author-card-label">手机 / 微信</span>
+          <a class="author-card-link" href={`tel:${profile.phone}`}>{profile.phone}</a>
+          <button type="button" class="author-card-copy" data-copy-wechat={profile.wechatId}>复制微信号</button>
+        </p>
+        <p class="author-card-contact-row">
+          <span class="author-card-label">电子邮箱</span>
+          <a class="author-card-link" href={`mailto:${profile.email}`}>{profile.email}</a>
+        </p>
+      </div>
+      <p class="author-card-note">{profile.cardNote}本页一般性法律信息不构成针对具体个案的法律意见。</p>
+    </div>
+    <div class="author-card-qr">
+      <div class="author-card-qr-frame">
+        <img src={profile.wechatQr} alt={`${profile.name}律师工作微信二维码`} width="116" height="116" loading="lazy" decoding="async" />
+      </div>
+      <p class="author-card-qr-title">扫码添加微信</p>
+      <p class="author-card-qr-sub">法律咨询 · 业务合作</p>
+    </div>
+  </div>
+</aside>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll("[data-copy-wechat]");
+    buttons.forEach((btn) => {
+      if (btn.getAttribute("data-copy-bound") === "true") return;
+      btn.setAttribute("data-copy-bound", "true");
+      btn.addEventListener("click", async () => {
+        const value = btn.getAttribute("data-copy-wechat") || "";
+        const originalText = btn.textContent || "复制微信号";
+        let copied = false;
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(value);
+            copied = true;
+          }
+        } catch {
+          copied = false;
+        }
+        if (!copied) {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = value;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.opacity = "0";
+            document.body.appendChild(ta);
+            ta.select();
+            const legacyCopy = Reflect.get(document, "execCommand");
+            if (typeof legacyCopy === "function") {
+              copied = Boolean(legacyCopy.call(document, "copy"));
+            }
+            document.body.removeChild(ta);
+          } catch {
+            copied = false;
+          }
+        }
+        btn.textContent = copied ? "已复制微信号" : value;
+        btn.classList.toggle("is-copied", copied);
+        window.setTimeout(() => {
+          btn.textContent = originalText;
+          btn.classList.remove("is-copied");
+        }, 2000);
+      });
+    });
+  })();
+</script>
