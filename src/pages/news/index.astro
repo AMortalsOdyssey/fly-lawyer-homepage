@@ -1,27 +1,34 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { sortNews, unique } from "@/utils/content";
+import { NEWS_CATEGORIES, NEWS_PER_PAGE, sortNews, unique } from "@/utils/content";
 
 const newsItems = sortNews(await getCollection("news"));
-const categories = unique(newsItems.map((item) => item.data.category));
+const existingCategories = unique(newsItems.map((item) => item.data.category));
+const knownOrder: string[] = [...NEWS_CATEGORIES];
+const categories = [
+  ...NEWS_CATEGORIES.filter((cat) => existingCategories.includes(cat)),
+  ...existingCategories.filter((cat) => !knownOrder.includes(cat))
+];
 ---
 
-<BaseLayout title="动态资讯" description="方丽英律师动态资讯、专业活动、荣誉消息与公益普法记录。">
+<BaseLayout title="动态资讯" description="方丽英律师动态资讯、专业建设、公益普法、行业交流与荣誉认可记录。">
   <section class="page-hero">
     <div class="container">
       <span class="eyebrow">News</span>
       <h1 class="section-title">动态资讯</h1>
-      <p class="section-lead">专业活动、荣誉消息、公益普法与律所动态。</p>
+      <p class="section-lead">专业建设、公益普法、行业交流、荣誉与认可及人文活动。</p>
     </div>
   </section>
   <section class="section">
     <div class="container">
-      <div class="filter-bar" data-filter-control="[data-news-card]">
-        <button class="active" type="button" data-filter="全部">全部</button>
-        {categories.map((category) => <button type="button" data-filter={category}>{category}</button>)}
+      <div class="filter-bar" data-news-filter-control data-per-page={String(NEWS_PER_PAGE)}>
+        <button class="active" type="button" data-filter="全部" aria-pressed="true">全部</button>
+        {categories.map((category) => (
+          <button type="button" data-filter={category} aria-pressed="false">{category}</button>
+        ))}
       </div>
-      <div class="list-stack">
+      <div class="list-stack" id="news-list">
         {newsItems.map((item) => (
           <a class="insight-card news-card" href={`/news/${item.id}/`} data-news-card data-category={item.data.category}>
             <div>
@@ -33,6 +40,94 @@ const categories = unique(newsItems.map((item) => item.data.category));
           </a>
         ))}
       </div>
+      <nav class="pager" id="news-pager" aria-label="动态分页" hidden></nav>
     </div>
   </section>
 </BaseLayout>
+
+<script is:inline>
+  (() => {
+    const control = document.querySelector("[data-news-filter-control]");
+    const list = document.getElementById("news-list");
+    const pager = document.getElementById("news-pager");
+    if (!control || !list || !pager) return;
+
+    const perPage = Math.max(1, Number(control.getAttribute("data-per-page")) || 10);
+    const buttons = Array.from(control.querySelectorAll("[data-filter]"));
+    const cards = Array.from(list.querySelectorAll("[data-news-card]"));
+    let activeFilter = "全部";
+    let currentPage = 1;
+
+    const render = (scrollToTop) => {
+      const matched = cards.filter((card) => {
+        const cat = (card.getAttribute("data-category") || "").trim();
+        return activeFilter === "全部" || cat === activeFilter;
+      });
+      const totalPages = Math.max(1, Math.ceil(matched.length / perPage));
+      if (currentPage > totalPages) currentPage = totalPages;
+      const start = (currentPage - 1) * perPage;
+      const end = start + perPage;
+      const visibleSet = new Set(matched.slice(start, end));
+
+      cards.forEach((card) => {
+        const show = visibleSet.has(card);
+        card.classList.toggle("filtered-out", !show);
+        card.toggleAttribute("hidden", !show);
+      });
+
+      buttons.forEach((btn) => {
+        const isActive = (btn.getAttribute("data-filter") || "").trim() === activeFilter;
+        btn.classList.toggle("active", isActive);
+        btn.setAttribute("aria-pressed", String(isActive));
+      });
+
+      pager.innerHTML = "";
+      if (totalPages <= 1) {
+        pager.setAttribute("hidden", "");
+      } else {
+        pager.removeAttribute("hidden");
+        const addBtn = (label, page, disabled, isCurrent) => {
+          if (isCurrent) {
+            const span = document.createElement("span");
+            span.className = "current";
+            span.setAttribute("aria-current", "page");
+            span.textContent = label;
+            pager.appendChild(span);
+            return;
+          }
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.textContent = label;
+          btn.disabled = disabled;
+          if (!disabled) {
+            btn.addEventListener("click", () => {
+              currentPage = page;
+              render(true);
+            });
+          }
+          pager.appendChild(btn);
+        };
+
+        addBtn("上一页", currentPage - 1, currentPage <= 1, false);
+        for (let p = 1; p <= totalPages; p++) {
+          addBtn(String(p), p, false, p === currentPage);
+        }
+        addBtn("下一页", currentPage + 1, currentPage >= totalPages, false);
+      }
+
+      if (scrollToTop) {
+        control.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeFilter = (btn.getAttribute("data-filter") || "全部").trim();
+        currentPage = 1;
+        render(false);
+      });
+    });
+
+    render(false);
+  })();
+</script>

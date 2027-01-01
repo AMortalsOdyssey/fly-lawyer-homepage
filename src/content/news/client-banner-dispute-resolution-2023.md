@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师为民解忧获赠锦旗"
-category: "当事人认可"
+category: "荣誉与认可"
 pubDate: 2023-03-09
 summary: "当事人家属赠送“扶危济困，依法维权”“专业过硬，为民解忧”锦旗，认可方丽英律师的办案服务。"
 featured: false

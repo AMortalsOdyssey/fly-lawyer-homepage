@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师入选第六批广东省律师协会涉外律师人才库"
-category: "荣誉奖项"
+category: "荣誉与认可"
 pubDate: 2025-04-03
 summary: "方丽英律师入选第六批广东省律师协会涉外律师人才库涉外律师新锐人才库名单。"
 featured: false

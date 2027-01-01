@@ -6,7 +6,8 @@ pubDate: 2026-09-30
 authors:
   - "方丽英律师"
 summary: "结合2025年施行的《民法典婚姻家庭编司法解释（二）》与广州家事审判实务，从夫妻财产摸底、父母出资购房、第三者赠与追回、子女抚养与家务补偿、债务隔离、离婚协议及证据固定十个维度，梳理离婚前必须算清的现实账与法律账。"
-relatedCases: []
+relatedCases:
+  - "divorce-mediation-banner-2025"
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/6uqxzqjBzb-GED5PXtuKFQ"
 ---

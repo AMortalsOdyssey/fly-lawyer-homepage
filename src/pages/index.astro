@@ -189,6 +189,10 @@ const faqSchema = {
       <span class="eyebrow">Insights</span>
       <h2 class="section-title">专业研究与普法动态</h2>
       <p class="section-lead">{profile.research}</p>
+      <div class="subsection-heading">
+        <h3>法律解读</h3>
+        <a class="card-link" href="/insights/">查看全部解读</a>
+      </div>
       <div class="list-stack">
         {featuredInsights.map((item) => (
           <a class="insight-card" href={`/insights/${item.id}/`} data-category={item.data.type} data-reveal>

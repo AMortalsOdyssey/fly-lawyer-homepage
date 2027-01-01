@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleMeta from "@/components/ArticleMeta.astro";
 import AuthorCard from "@/components/AuthorCard.astro";
+import { getCasePracticeSlugs, sortInsights, sortPractice } from "@/utils/content";
 import { buildArticleSchema } from "@/utils/structured-data";
 
 export async function getStaticPaths() {
@@ -12,6 +13,12 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const allInsights = sortInsights(await getCollection("insights"));
+const allPractice = sortPractice(await getCollection("practice"));
+const relatedInsights = allInsights
+  .filter((item) => item.data.relatedCases.includes(entry.id))
+  .slice(0, 3);
+const relatedPractice = getCasePracticeSlugs(entry.id, allPractice);
 const canonical = `/cases/${entry.id}/`;
 const articleSchema = buildArticleSchema({
   type: "Article",
@@ -46,10 +53,47 @@ const articleSchema = buildArticleSchema({
         <AuthorCard />
       </article>
       <aside class="detail-aside">
-        <h2>争议焦点</h2>
-        <ul class="clean-list">{entry.data.focus.map((item) => <li>{item}</li>)}</ul>
-        <h2>处理要点</h2>
-        <ul class="clean-list">{entry.data.handling.map((item) => <li>{item}</li>)}</ul>
+        <div class="aside-block">
+          <h2>争议焦点</h2>
+          <ul class="clean-list">{entry.data.focus.map((item) => <li>{item}</li>)}</ul>
+        </div>
+        <div class="aside-block">
+          <h2>处理要点</h2>
+          <ul class="clean-list">{entry.data.handling.map((item) => <li>{item}</li>)}</ul>
+        </div>
+        {relatedInsights.length > 0 && (
+          <div class="aside-block">
+            <h2>相关法律解读</h2>
+            <ul class="aside-links">
+              {relatedInsights.map((item) => (
+                <li>
+                  <a href={`/insights/${item.id}/`}>{item.data.title}</a>
+                  <span class="aside-link-meta">{item.data.type} · {item.data.pubDate.toLocaleDateString("zh-CN")}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {relatedPractice.length > 0 && (
+          <div class="aside-block">
+            <h2>对应专业服务</h2>
+            <ul class="aside-links">
+              {relatedPractice.map((item) => (
+                <li>
+                  <a href={`/practice/${item.id}/`}>{item.data.title}</a>
+                  <span class="aside-link-meta">{item.data.summary}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div class="aside-block aside-cta">
+          <p>如需评估类似争议的处理方案，可联系方丽英律师预约沟通。</p>
+          <div class="aside-cta-actions">
+            <a class="button" href="#author-card">扫码或电话咨询</a>
+            <a class="text-link" href="/contact/">查看完整联系方式</a>
+          </div>
+        </div>
       </aside>
     </div>
   </section>

@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师赴广东卓建律师事务所参观交流学习"
-category: "学习研修"
+category: "行业交流"
 pubDate: 2023-04-25
 summary: "方丽英律师一同赴广东卓建律师事务所参观交流，学习提成制律所一体化运营经验。"
 featured: false

@@ -3,6 +3,7 @@ import { getCollection, render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import ArticleMeta from "@/components/ArticleMeta.astro";
 import AuthorCard from "@/components/AuthorCard.astro";
+import { getInsightPracticeSlugs, sortInsights, sortPractice } from "@/utils/content";
 import { buildArticleSchema } from "@/utils/structured-data";
 
 export async function getStaticPaths() {
@@ -12,6 +13,18 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const allCases = await getCollection("cases");
+const allInsights = sortInsights(await getCollection("insights"));
+const allPractice = sortPractice(await getCollection("practice"));
+const caseMap = new Map(allCases.map((item) => [item.id, item]));
+const relatedCases = entry.data.relatedCases
+  .map((id) => caseMap.get(id))
+  .filter((item): item is NonNullable<typeof item> => Boolean(item));
+const relatedPractice = getInsightPracticeSlugs(entry.id, allPractice);
+const otherInsights = allInsights.filter((item) => item.id !== entry.id);
+const sameField = otherInsights.filter((item) => item.data.field === entry.data.field);
+const diffField = otherInsights.filter((item) => item.data.field !== entry.data.field);
+const relatedInsights = [...sameField, ...diffField].slice(0, 3);
 const canonical = `/insights/${entry.id}/`;
 const articleSchema = buildArticleSchema({
   type: "Article",
@@ -46,12 +59,60 @@ const articleSchema = buildArticleSchema({
         <AuthorCard />
       </article>
       <aside class="detail-aside">
-        <h2>文章属性</h2>
-        <ul class="clean-list">
-          <li>类型：{entry.data.type}</li>
-          <li>领域：{entry.data.field}</li>
-          <li>日期：{entry.data.pubDate.toLocaleDateString("zh-CN")}</li>
-        </ul>
+        <div class="aside-block">
+          <h2>文章属性</h2>
+          <ul class="clean-list">
+            <li>类型：{entry.data.type}</li>
+            <li>领域：{entry.data.field}</li>
+            <li>日期：{entry.data.pubDate.toLocaleDateString("zh-CN")}</li>
+          </ul>
+        </div>
+        {relatedCases.length > 0 && (
+          <div class="aside-block">
+            <h2>相关精选案例</h2>
+            <ul class="aside-links">
+              {relatedCases.map((item) => (
+                <li>
+                  <a href={`/cases/${item.id}/`}>{item.data.title}</a>
+                  <span class="aside-link-meta">{item.data.category} · {item.data.field}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {relatedPractice.length > 0 && (
+          <div class="aside-block">
+            <h2>对应专业服务</h2>
+            <ul class="aside-links">
+              {relatedPractice.map((item) => (
+                <li>
+                  <a href={`/practice/${item.id}/`}>{item.data.title}</a>
+                  <span class="aside-link-meta">{item.data.summary}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        {relatedInsights.length > 0 && (
+          <div class="aside-block">
+            <h2>延伸阅读</h2>
+            <ul class="aside-links">
+              {relatedInsights.map((item) => (
+                <li>
+                  <a href={`/insights/${item.id}/`}>{item.data.title}</a>
+                  <span class="aside-link-meta">{item.data.type} · {item.data.pubDate.toLocaleDateString("zh-CN")}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+        <div class="aside-block aside-cta">
+          <p>涉及类似广州婚姻家事或财产分割问题，可联系方丽英律师预约沟通。</p>
+          <div class="aside-cta-actions">
+            <a class="button" href="#author-card">扫码或电话咨询</a>
+            <a class="text-link" href="/contact/">查看完整联系方式</a>
+          </div>
+        </div>
       </aside>
     </div>
   </section>

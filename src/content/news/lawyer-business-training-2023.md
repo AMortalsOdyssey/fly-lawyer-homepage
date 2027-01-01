@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师开展二次开拓案源培训"
-category: "专业分享"
+category: "专业建设"
 pubDate: 2023-03-17
 summary: "方丽英律师围绕青年律师案源积累、谈案效率、报价技巧和有效沟通进行培训分享。"
 featured: false

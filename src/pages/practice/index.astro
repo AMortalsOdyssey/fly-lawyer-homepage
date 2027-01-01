@@ -1,11 +1,15 @@
 ---
 import { getCollection, render } from "astro:content";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { sortPractice } from "@/utils/content";
+import AuthorCard from "@/components/AuthorCard.astro";
+import { getPracticeRelated, sortCases, sortInsights, sortPractice } from "@/utils/content";
 
 const practice = sortPractice(await getCollection("practice"));
 const activePractice = practice[0];
 const { Content } = await render(activePractice);
+const allCases = sortCases(await getCollection("cases"));
+const allInsights = sortInsights(await getCollection("insights"));
+const { relatedCases, relatedInsights } = getPracticeRelated(activePractice.id, allCases, allInsights);
 ---
 
 <BaseLayout
@@ -43,6 +47,39 @@ const { Content } = await render(activePractice);
       <article class="practice-content-panel" aria-labelledby="practice-current-title">
         <h2 id="practice-current-title">{activePractice.data.title}</h2>
         <div class="article-body practice-body"><Content /></div>
+        {(relatedCases.length > 0 || relatedInsights.length > 0) && (
+          <section class="practice-related" aria-label="相关案例与法律解读">
+            {relatedCases.length > 0 && (
+              <div class="practice-related-group">
+                <h3>相关精选案例</h3>
+                <div class="practice-related-list">
+                  {relatedCases.map((item) => (
+                    <a class="practice-related-card" href={`/cases/${item.id}/`}>
+                      <span class="practice-related-meta">{item.data.category} · {item.data.field}</span>
+                      <strong>{item.data.title}</strong>
+                      <p>{item.data.summary}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+            {relatedInsights.length > 0 && (
+              <div class="practice-related-group">
+                <h3>相关法律解读</h3>
+                <div class="practice-related-list">
+                  {relatedInsights.map((item) => (
+                    <a class="practice-related-card" href={`/insights/${item.id}/`}>
+                      <span class="practice-related-meta">{item.data.type} · {item.data.pubDate.toLocaleDateString("zh-CN")}</span>
+                      <strong>{item.data.title}</strong>
+                      <p>{item.data.summary}</p>
+                    </a>
+                  ))}
+                </div>
+              </div>
+            )}
+          </section>
+        )}
+        <AuthorCard />
       </article>
     </div>
   </section>

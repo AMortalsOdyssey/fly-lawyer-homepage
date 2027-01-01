@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师参与青年律师训练营授课"
-category: "专业分享"
+category: "专业建设"
 pubDate: 2022-09-27
 summary: "方丽英律师作为授课律师参与天习律师事务所青年律师训练营，为青年律师成长提供经验分享。"
 featured: false

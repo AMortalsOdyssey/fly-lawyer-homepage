@@ -6,7 +6,8 @@ pubDate: 2026-08-31
 authors:
   - "方丽英律师"
 summary: "第三方经营资金进入个人账户后，如何区分账户流水、经营收益与夫妻共同财产？从资金来源、支出去向、业务背景和财产留存出发，梳理代收代付争议中的举证与质证方法。"
-relatedCases: []
+relatedCases:
+  - "divorce-mediation-banner-2025"
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/Y4AgCyZfQwIHT5UGOrkLFg"
 ---

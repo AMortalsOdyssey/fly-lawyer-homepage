@@ -1,6 +1,6 @@
 ---
 title: "方丽英律师获聘广州市黄埔区人民法院特邀调解员"
-category: "社会职务"
+category: "荣誉与认可"
 pubDate: 2024-03-26
 summary: "方丽英律师获聘广州市黄埔区人民法院特邀调解员，聘期3年，参与诉前联调工作。"
 featured: false

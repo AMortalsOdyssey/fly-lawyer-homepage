@@ -4,7 +4,8 @@ type: "解读"
 field: "民法典与婚姻家事"
 pubDate: 2025-03-27
 summary: "围绕婚姻家庭编司法解释（二）中的重婚无效、同居析产、房屋分割、赠与效力和子女权益保护等问题展开解读。"
-relatedCases: []
+relatedCases:
+  - "divorce-mediation-banner-2025"
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/PaTe3CVe7fOsaXSnzW4lzA"
 ---
