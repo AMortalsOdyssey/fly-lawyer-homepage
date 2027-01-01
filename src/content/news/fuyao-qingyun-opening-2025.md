@@ -6,7 +6,7 @@ summary: "方丽英律师在“扶摇计划”与“青云班”开营仪式上�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/SWoAPENcZ3RoTw2er_YjRA"
 ---
-**专业建设**
+
 
 广东天习律师事务所“扶摇计划”开营仪式与“青云班”律师IP打造赋能培训圆满收官。本次活动围绕青年律师成长、职业定位、品牌建设和业务能力提升展开。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师与钱伯斯大中华区代表围绕律所专业建设�
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/N5Mnieqn7AFkIWSebpvcTg"
 ---
-**行业交流**
+
 
 2026年3月20日，国际权威法律评级机构钱伯斯（Chambers and Partners）大中华区客户经理陈思琪女士到访广东天习律师事务所，与副主任、高级合伙人方丽英律师及于洋律师进行了友好而深入的交流。双方围绕天习所的发展战略、国际法律评级体系及行业发展趋势等议题，展开了富有成效的探讨。
 

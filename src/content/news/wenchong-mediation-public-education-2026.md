@@ -7,8 +7,6 @@ featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/XWBgHTo16ItlZ4_cDaDlkQ"
 ---
 
-**公益普法**
-
 2026年5月28日，方丽英律师受文冲街道办事处邀请，担任“2026年文冲街道人民调解业务暨‘法律明白人’素养培训”主讲人。街道人民调解员、社区网格员及“法律明白人”代表等参加学习，共同探讨基层纠纷化解中的程序规范与实务方法。
 
 <img src="/images/news/wenchong-mediation-public-education-2026/01.jpg" alt="文冲街道人民调解业务暨法律明白人素养培训现场" width="1080" height="673" loading="lazy" decoding="async" />

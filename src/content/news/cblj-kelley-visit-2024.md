@@ -6,7 +6,7 @@ summary: "方丽英律师接待《商法》CBLJ出版人Kelley Fong方启理先�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/5WGM6eIeHM5zWKe4EMLbSA"
 ---
-**行业交流**
+
 
 2024年8月9日下午，《商法》（CBLJ）出版人Kelley Fong方启理先生到访广东天习律师事务所参与座谈交流会。刘斌主任、方丽英副主任热情接待。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师陪同广州市黄埔区司法局一行参观指导，�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/DPK48Y6aiFyz8C7bznPP3A"
 ---
-**来访交流**
+
 
 2023年8月23日下午，黄埔区司法局律工科科长丁向辉、段慧芳一行到访广东天习律师事务所参观指导工作。刘斌主任、方丽英副主任陪同进行座谈交流。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师接待广州市黄埔区司法局领导一行，并介�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/YS26FtMktZ6QQfhpC6HhQQ"
 ---
-**来访交流**
+
 
 2024年10月11日下午，广州市黄埔区司法局律工科科长丁向辉一行到访广东天习律师事务所调研参观。主任刘斌律师、副主任方丽英律师热情接待并全程陪同，共同参与座谈交流。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师参加小习读书会《与玛格丽特的午后》观�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/0uKZqD5elWNaIS71QlnH4g"
 ---
-**人文活动**
+
 
 2023年8月29日晚，天习·小习读书会在律所大会议室组织《与玛格丽特的午后》观影活动。副主任方丽英律师、读书会主理人郭振律师等人员参与此次活动。
 

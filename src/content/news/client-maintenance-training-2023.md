@@ -6,7 +6,7 @@ summary: "方丽英律师在提成律师交流培训会上分享客户维护与�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/s8ngFbJ2h_IVN5GniypXGw"
 ---
-**专业分享**
+
 
 2023年6月，广东天习律师事务所举办提成律师交流培训会，围绕律师业务能力提升、客户沟通和持续性发展等主题展开交流。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师与《商法》出版人Kelley方启理先生围绕行�
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/PPUaLaNSElKQ3w6_FUAjEA"
 ---
-**行业交流**
+
 
 2026年3月18日，国际知名法律媒体《商法》（China Business Law Journal）出版人Kelley方启理先生到访广东天习律师事务所，与高级合伙人、主任刘斌律师，高级合伙人、副主任方丽英律师围绕行业发展、战略创新与前沿技术等议题展开深入交流。
 

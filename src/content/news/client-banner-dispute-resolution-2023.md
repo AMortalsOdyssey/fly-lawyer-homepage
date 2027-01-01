@@ -7,7 +7,6 @@ featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/1M1HoPNrnRjKH9TmkJaHWw?scene=334"
 ---
 
-**当事人认可**
 
 2023年3月9日，当事人家属来到天习律师事务所，将两面分别绣有“扶危济困，依法维权”及“专业过硬，为民解忧”的锦旗，亲手送到了方丽英律师手上，以示感谢。
 

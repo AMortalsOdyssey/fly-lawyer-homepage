@@ -7,8 +7,6 @@ featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/MPMJgE-WGUMNmCfJT3uZxQ"
 ---
 
-**行业交流**
-
 2026年9月2日上午，汕尾仲裁委员会及其分支机构汕尾深汕国际仲裁院有关代表到访广东天习律师事务所，开展交流座谈。方丽英律师以律所副主任身份，与主任刘斌律师及多位同事共同接待来访嘉宾，围绕仲裁实务应用、争议解决方式选择及后续交流合作等议题进行探讨。
 
 <img src="/images/news/shanwei-arbitration-exchange-2026/01.jpg" alt="汕尾仲裁机构来访代表与天习律师合影" width="1080" height="661" loading="lazy" decoding="async" />

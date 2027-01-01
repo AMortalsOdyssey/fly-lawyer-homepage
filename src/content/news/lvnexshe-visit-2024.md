@@ -6,7 +6,7 @@ summary: "方丽英律师接待律新社创始人、CEO王凤梅一行，并介�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/LrQ-r9ftl0hnrPx1oKPSiA"
 ---
-**行业交流**
+
 
 2024年5月22日，律新社创始人、CEO王凤梅等一行到访广东天习律师事务所参观交流。刘斌主任、方丽英副主任热情接待。
 

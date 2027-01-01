@@ -6,7 +6,7 @@ summary: "方丽英律师受聘为广州市黄埔区法学会公益法律咨询�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/7COkRqeVlXR0nOFOocVWSA"
 ---
-**社会职务**
+
 
 为更好地服务社区、普及法律知识、保障公民合法权益，黄埔区法学会组建公益法律咨询专家团。近日，黄埔区法学会正式公布成员名单。
 

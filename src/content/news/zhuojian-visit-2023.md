@@ -6,7 +6,7 @@ summary: "方丽英律师一同赴广东卓建律师事务所参观交流，学�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/f-n3Vvf_VMQtHJQwFMfSMA"
 ---
-**学习研修**
+
 
 2023年4月22日，黄埔区律工委组织区内律师前往深圳，参观卓建法律博物馆，学习卓建律师事务所提成制律所一体化运营经验。
 

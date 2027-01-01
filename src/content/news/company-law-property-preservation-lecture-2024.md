@@ -6,7 +6,7 @@ summary: "方丽英律师参加新《公司法》与《财产保全》专题讲�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/AVGVGmbAQ-7Y3t9Ljb-rrg"
 ---
-**学习研修**
+
 
 随着新《公司法》的正式实施，公司法相关规则发生较大变化。为帮助律师紧跟法律前沿、提升专业能力，广东天习律师事务所举办新《公司法》与《财产保全》专题讲座。
 

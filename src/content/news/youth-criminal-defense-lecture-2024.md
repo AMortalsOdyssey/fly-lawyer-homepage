@@ -6,7 +6,7 @@ summary: "方丽英律师担任《新形势下青年刑辩律师破局之道》�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/7og-dFGtjHGPV36ri1uHFw"
 ---
-**专业活动**
+
 
 2024年7月25日，为进一步拓展青年律师在刑事辩护领域的办案新思维，广东天习律师事务所举办《新形势下青年刑辩律师破局之道》专题讲座。
 

@@ -6,7 +6,7 @@ summary: "方丽英律师参与接待西北大学国内合作与校友工作处�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/pOZPoISMRmEYrRaf6vjwnA"
 ---
-**行业交流**
+
 
 2022年9月28日上午，西北大学国内合作与校友工作处副处长燕来、办公室主任李启超到访广东天习律师事务所，就实习基地、就业指导、校招、在职人员学历提升以及管理能力深造等事项进行洽谈。
 

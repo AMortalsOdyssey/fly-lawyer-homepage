@@ -6,7 +6,7 @@ summary: "方丽英律师作为授课律师参与天习律师事务所青年律�
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/oyP1OvJHG6Lvjz6nSpsVcg"
 ---
-**专业分享**
+
 
 2022年9月24日，广东天习律师事务所举办的2022年第一期青年律师训练营圆满结束。
 
