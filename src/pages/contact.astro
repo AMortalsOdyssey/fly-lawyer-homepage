@@ -18,7 +18,7 @@ import { profile } from "@/data/profile";
       <div class="contact-panel contact-card">
         <div class="contact-header">
           <div class="contact-avatar">
-            <img src="/assets/fangliying-portrait.png" alt={`${profile.name}律师职业形象照`} width="88" height="88" loading="lazy" decoding="async" />
+            <img src="/assets/fangliying-portrait.webp" alt={`${profile.name}律师职业形象照`} width="88" height="88" loading="lazy" decoding="async" />
           </div>
           <div class="author-card-identity">
             <div class="author-card-head">
@@ -45,13 +45,19 @@ import { profile } from "@/data/profile";
                 <dd><a class="contact-value-link" href={`mailto:${profile.email}`}>{profile.email}</a></dd>
               </div>
               <div class="contact-item">
-                <dt>办公地址</dt>
-                <dd>{profile.address}</dd>
+                <dt>主要接待地址</dt>
+                <dd>{profile.address}（{profile.firm}）</dd>
               </div>
               <div class="contact-item">
-                <dt>官方介绍</dt>
+                <dt>律所登记地址</dt>
+                <dd>{profile.registeredAddress}（详见广州市律师协会律所公示页）</dd>
+              </div>
+              <div class="contact-item">
+                <dt>官方公示页</dt>
                 <dd>
-                  <a class="text-link" href={profile.officialProfileUrl} target="_blank" rel="noopener noreferrer">查看广东天习律师事务所官方信息页</a>
+                  <a class="text-link" href={profile.gzLawyerUrl} target="_blank" rel="noopener noreferrer">广州市律师协会个人登记页</a>
+                  {" ｜ "}
+                  <a class="text-link" href={profile.officialProfileUrl} target="_blank" rel="noopener noreferrer">广东天习律师事务所个人页</a>
                 </dd>
               </div>
             </dl>

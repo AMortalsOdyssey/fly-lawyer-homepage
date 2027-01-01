@@ -30,11 +30,11 @@ export const GET: APIRoute = async () => {
     { path: "/news/" },
     { path: "/insights/" },
     { path: "/contact/" },
-    ...practice.map((item) => ({ path: `/practice/${item.id}/` })),
-    ...cases.map((item) => ({ path: `/cases/${item.id}/` })),
+    ...practice.map((item) => ({ path: `/practice/${item.id}/`, lastmod: item.data.updatedAt })),
+    ...cases.map((item) => ({ path: `/cases/${item.id}/`, lastmod: item.data.updatedAt })),
     ...casePages.map((item) => ({ path: `/cases/page/${item.page}/` })),
-    ...news.map((item) => ({ path: `/news/${item.id}/`, lastmod: item.data.pubDate })),
-    ...insights.map((item) => ({ path: `/insights/${item.id}/`, lastmod: item.data.pubDate })),
+    ...news.map((item) => ({ path: `/news/${item.id}/`, lastmod: item.data.updatedAt ?? item.data.pubDate })),
+    ...insights.map((item) => ({ path: `/insights/${item.id}/`, lastmod: item.data.updatedAt ?? item.data.pubDate })),
     ...insightPages.map((item) => ({ path: `/insights/page/${item.page}/` }))
   ];
 

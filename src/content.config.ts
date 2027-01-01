@@ -12,7 +12,8 @@ const practice = defineCollection({
     order: z.number(),
     summary: z.string(),
     keywords: z.array(z.string()),
-    featured: z.boolean().default(false)
+    featured: z.boolean().default(false),
+    updatedAt: z.coerce.date().optional()
   })
 });
 
@@ -30,7 +31,8 @@ const cases = defineCollection({
     anonymized: z.string(),
     featured: z.boolean().default(false),
     order: z.number(),
-    sourceUrl: z.url().optional()
+    sourceUrl: z.url().optional(),
+    updatedAt: z.coerce.date().optional()
   })
 });
 
@@ -38,14 +40,15 @@ const insights = defineCollection({
   loader: glob({ pattern: "**/[^_]*.{md,mdx}", base: "./src/content/insights" }),
   schema: z.object({
     title: z.string(),
-    type: z.enum(["解读", "研究", "评论"]),
+    type: z.enum(["实务研究", "法规解读", "活动纪要与研讨", "合著摘编"]),
     field: z.string(),
     pubDate: z.coerce.date(),
     authors: z.array(z.string()).default(["方丽英律师"]),
     summary: z.string(),
     relatedCases: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
-    sourceUrl: z.url().optional()
+    sourceUrl: z.url().optional(),
+    updatedAt: z.coerce.date().optional()
   })
 });
 
@@ -58,7 +61,8 @@ const news = defineCollection({
     editor: z.string().default("方丽英律师个人主页"),
     summary: z.string(),
     featured: z.boolean().default(false),
-    sourceUrl: z.url().optional()
+    sourceUrl: z.url().optional(),
+    updatedAt: z.coerce.date().optional()
   })
 });
 

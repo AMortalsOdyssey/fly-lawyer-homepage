@@ -2,6 +2,7 @@
 title: "广州律师方丽英受邀为文冲街道主讲人民调解与“法律明白人”培训"
 category: "公益普法"
 pubDate: 2026-05-29
+updatedAt: 2027-01-01
 summary: "方丽英律师受邀为广州黄埔文冲街道主讲人民调解与法律明白人培训，围绕程序规范、社区纠纷处理及调解协议履行分享实务方法。"
 featured: true
 sourceUrl: "https://mp.weixin.qq.com/s/XWBgHTo16ItlZ4_cDaDlkQ"
@@ -17,7 +18,7 @@ sourceUrl: "https://mp.weixin.qq.com/s/XWBgHTo16ItlZ4_cDaDlkQ"
 
 <img src="/images/news/wenchong-mediation-public-education-2026/02.jpg" alt="方丽英律师讲解人民调解程序与实务" width="1080" height="673" loading="lazy" decoding="async" />
 
-围绕《中华人民共和国人民调解法》，培训讲解了受理原则、人员组成、调解协议效力及司法确认等内容，引导参训人员在沟通协调的同时重视程序规范，关注调解成果如何落实。
+围绕《中华人民共和国人民调解法》，培训讲解了受理原则、人员组成、调解协议效力及司法确认（依据该法第三十三条，双方认为有必要的，可自调解协议生效之日起三十日内共同向人民法院申请司法确认）等内容，引导参训人员在沟通协调的同时重视程序规范，关注调解成果如何落实。
 
 **从“能调”到“善调”，把协议写到履行层面**
 

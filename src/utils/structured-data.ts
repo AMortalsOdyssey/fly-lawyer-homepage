@@ -15,6 +15,7 @@ interface ArticleSchemaInput {
   description: string;
   authors: SchemaAuthor[];
   datePublished?: Date;
+  dateModified?: Date;
   /** 只有年份可考时用它（案例做过匿名化，不披露具体日期）。Schema.org 接受 YYYY 这种年度精度。 */
   yearPublished?: number;
   section?: string;
@@ -65,6 +66,7 @@ export function buildArticleSchema(input: ArticleSchemaInput) {
       : input.yearPublished
         ? { datePublished: String(input.yearPublished) }
         : {}),
+    ...(input.dateModified ? { dateModified: input.dateModified.toISOString().slice(0, 10) } : {}),
     ...(input.section ? { articleSection: input.section } : {}),
     ...(input.keywords?.length ? { keywords: input.keywords } : {})
   };

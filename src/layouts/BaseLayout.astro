@@ -49,7 +49,7 @@ const jsonLd = {
         occupationLocation: { "@type": "City", name: "广州市" }
       },
       url: siteMeta.domain,
-      image: `${siteMeta.domain}/assets/fangliying-portrait.png`,
+      image: `${siteMeta.domain}/assets/fangliying-portrait.webp`,
       telephone: profile.phone,
       email: profile.email,
       address: {
@@ -68,7 +68,7 @@ const jsonLd = {
       memberOf: profile.roles.map((role) => ({ "@type": "OrganizationRole", roleName: role })),
       worksFor: { "@id": `${siteMeta.domain}/#lawfirm` },
       knowsAbout: profile.practiceAreas,
-      sameAs: [profile.officialProfileUrl, profile.firmUrl]
+      sameAs: [profile.gzLawyerUrl, profile.officialProfileUrl]
     },
     {
       "@type": "LegalService",
@@ -109,6 +109,7 @@ const jsonLd = {
 <html lang="zh-CN">
   <head>
     <meta charset="UTF-8" />
+    <script is:inline>document.documentElement.classList.add("js");</script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />

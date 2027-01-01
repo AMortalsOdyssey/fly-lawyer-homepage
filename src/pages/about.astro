@@ -16,7 +16,7 @@ import { profile } from "@/data/profile";
       </div>
       <div class="about-hero-portrait">
         <img
-          src="/assets/fangliying-portrait.png"
+          src="/assets/fangliying-portrait.webp"
           alt="方丽英律师职业形象照，广州婚姻家事与家族财富传承律师"
           loading="eager"
           fetchpriority="high"
@@ -38,7 +38,7 @@ import { profile } from "@/data/profile";
           {profile.practiceAreas.map((area) => <span class="tag">{area}</span>)}
         </div>
         <h2 class="clients-heading">服务企业与单位</h2>
-        <p>{profile.clients.join("、")}等数十家企业和单位。</p>
+        <p>{profile.clientsSummary}</p>
       </article>
       <aside class="side-rail">
         <div class="rail-block">

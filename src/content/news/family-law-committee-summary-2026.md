@@ -1,7 +1,8 @@
 ---
-title: "方丽英律师主持婚姻家庭法律专业委员会年度总结会议"
+title: "方丽英律师作天习婚家委 2025 年度工作总结汇报（陈雨泽律师主持）"
 category: "专业建设"
 pubDate: 2026-02-04
+updatedAt: 2027-01-01
 summary: "方丽英律师作为婚姻家庭法律专业委员会主任作年度总结，回顾专业研讨、普法活动和团队建设工作。"
 featured: false
 sourceUrl: "https://mp.weixin.qq.com/s/3bvlTxJ6zzqJqXaXilp9GQ"

@@ -33,6 +33,7 @@ const articleSchema = buildArticleSchema({
   description: entry.data.summary,
   authors: entry.data.authors.map((name) => ({ name })),
   datePublished: entry.data.pubDate,
+  dateModified: entry.data.updatedAt,
   section: entry.data.field,
   keywords: [entry.data.type, entry.data.field, "方丽英律师"]
 });
