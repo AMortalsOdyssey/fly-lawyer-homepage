@@ -10,7 +10,6 @@ export const profile = {
   wechatQr: "/assets/fangliying-wechat-qr.jpg",
   cardFocus: "婚姻家事与家族财富管理、家企资产隔离、涉外家事及民商事争议",
   cardNote: "如涉及广州婚姻家事、房产股权分割或家族财富规划个案问题，可扫码添加工作微信或致电预约沟通。",
-  firmPhone: "020-82557857",
   address: "广东省广州市黄埔区黄埔大道东840号3201、3204室",
   city: "广州",
   officialProfileUrl: "https://www.tianxils.com/ATeamOfLawyers/info_itemid_77.html",

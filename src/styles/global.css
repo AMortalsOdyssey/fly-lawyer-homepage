@@ -2066,11 +2066,167 @@ textarea {
   line-height: 16px;
 }
 
+.contact-panel.contact-card {
+  padding: 0;
+  border: 1px solid rgba(6, 58, 155, 0.12);
+  border-top: 4px solid var(--blue-700);
+  border-radius: 6px;
+  box-shadow: 0 10px 28px rgba(7, 31, 95, 0.05);
+  overflow: hidden;
+}
+
+.contact-header {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 30px 40px 26px;
+  margin-bottom: 0;
+  background: linear-gradient(180deg, #f6f9ff 0%, #ffffff 100%);
+  border-bottom: 1px solid rgba(6, 58, 155, 0.1);
+}
+
+.contact-avatar {
+  width: 88px;
+  height: 88px;
+  flex: 0 0 88px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 35%, #f5f8fe 0%, #dfe7f6 100%);
+  border: 3px solid #fff;
+  box-shadow:
+    0 0 0 1.5px rgba(6, 58, 155, 0.24),
+    0 6px 16px rgba(7, 31, 95, 0.1);
+}
+
+.contact-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 6%;
+  transform: scale(1.18);
+  transform-origin: 50% 10%;
+}
+
+.contact-header .author-card-head strong {
+  font-size: 24px;
+}
+
+.contact-header .author-card-org {
+  margin: 5px 0 2px;
+  font-size: 14.5px;
+  line-height: 22px;
+  color: #2e3545;
+}
+
+.contact-header .author-card-license {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 20px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
 .contact-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 210px;
-  gap: 32px;
+  grid-template-columns: minmax(0, 1fr) 236px;
+  gap: 40px;
   align-items: center;
+  padding: 30px 40px 32px;
+}
+
+.contact-details {
+  min-width: 0;
+}
+
+.contact-details .contact-focus {
+  margin: 0 0 18px;
+  padding: 11px 16px;
+  border-left: 3px solid var(--blue-700);
+  border-radius: 0 4px 4px 0;
+  background: #f8faff;
+  color: #2e3545;
+  font-size: 13.5px;
+  line-height: 24px;
+}
+
+.contact-details .contact-focus span {
+  color: var(--blue-800);
+  font-weight: 600;
+}
+
+.contact-list {
+  margin: 0;
+  padding: 0;
+}
+
+.contact-item {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 16px;
+  align-items: baseline;
+  padding: 13px 0;
+  border-bottom: 1px solid rgba(7, 31, 95, 0.08);
+}
+
+.contact-item:first-child {
+  padding-top: 2px;
+}
+
+.contact-item:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.contact-item dt {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 26px;
+}
+
+.contact-item dd {
+  margin: 0;
+  color: #1f2633;
+  font-size: 14.5px;
+  line-height: 26px;
+  min-width: 0;
+}
+
+.contact-phone-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
+.contact-phone-link {
+  color: var(--blue-900);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 26px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.3px;
+}
+
+.contact-phone-link:hover {
+  color: var(--blue-700);
+}
+
+.contact-phone-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border: 1px solid rgba(6, 58, 155, 0.16);
+  border-radius: 999px;
+  background: var(--blue-100);
+  color: var(--blue-800);
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.contact-value-link {
+  color: var(--blue-700);
+  border-bottom: 1px solid rgba(6, 58, 155, 0.25);
 }
 
 .contact-wechat {
@@ -2078,34 +2234,56 @@ textarea {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding: 18px 16px;
-  border: 1px solid var(--line);
-  background: #f7f9fc;
+  padding: 22px 20px;
+  border: 1px solid rgba(6, 58, 155, 0.14);
+  border-radius: 8px;
+  background: linear-gradient(180deg, #f8faff 0%, #f2f6fd 100%);
 }
 
 .contact-wechat-frame {
-  padding: 8px;
-  border: 1px solid rgba(7, 31, 95, 0.14);
+  padding: 10px;
+  border: 1px solid rgba(7, 31, 95, 0.1);
+  border-radius: 8px;
   background: #fff;
+  box-shadow: 0 4px 14px rgba(7, 31, 95, 0.06);
 }
 
 .contact-wechat-frame img {
-  width: 160px;
-  height: 160px;
+  width: 156px;
+  height: 156px;
 }
 
-.contact-wechat-title {
-  margin: 10px 0 4px;
+.contact-wechat .contact-wechat-title {
+  margin: 12px 0 3px;
   color: var(--blue-900);
   font-size: 14px;
+  font-weight: 600;
   line-height: 20px;
 }
 
-.contact-wechat-sub {
-  margin: 0 0 10px;
+.contact-wechat .contact-wechat-sub {
+  margin: 0 0 12px;
   color: var(--muted);
-  font-size: 13px;
+  font-size: 12.5px;
+  line-height: 18px;
+  font-variant-numeric: tabular-nums;
+}
+
+.contact-wechat .author-card-copy {
+  padding: 4px 16px;
+  border-radius: 4px;
+  font-size: 12.5px;
   line-height: 20px;
+}
+
+.contact-panel.contact-card .contact-disclaimer {
+  margin: 0;
+  padding: 15px 40px;
+  border-top: 1px solid rgba(6, 58, 155, 0.1);
+  background: #fafbfd;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 22px;
 }
 
 @media (max-width: 640px) {
@@ -2145,12 +2323,39 @@ textarea {
     height: 156px;
   }
 
+  .contact-header {
+    gap: 14px;
+    padding: 22px 18px 18px;
+  }
+
+  .contact-avatar {
+    width: 64px;
+    height: 64px;
+    flex: 0 0 64px;
+  }
+
+  .contact-header .author-card-head strong {
+    font-size: 19px;
+  }
+
   .contact-layout {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 22px;
+    padding: 20px 18px 24px;
+  }
+
+  .contact-item {
+    grid-template-columns: 1fr;
+    gap: 2px;
+    padding: 11px 0;
   }
 
   .contact-wechat {
     width: 100%;
+    padding: 20px 16px;
+  }
+
+  .contact-panel.contact-card .contact-disclaimer {
+    padding: 14px 18px;
   }
 }
