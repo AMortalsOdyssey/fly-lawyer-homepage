@@ -14,7 +14,6 @@ export const profile = {
   city: "广州",
   officialProfileUrl: "https://www.tianxils.com/ATeamOfLawyers/info_itemid_77.html",
   gzLawyerUrl: "https://www.gzlawyer.org/lawyer/4598c51905574e7cab53f4c3ea2be25f?siteType=mobile",
-  registeredAddress: "广州市黄埔区黄埔大道东路840号2004A、3201、3204室",
   firmUrl: "https://tianxils.com/",
   intro:
     "方丽英律师，中共党员，法律硕士，广东天习律师事务所高级合伙人、副主任、婚姻家庭专业委员会主任。现任广东省律师协会融资租赁法律专业委员会委员、广州市律师协会第十一届女律师工作委员会委员、广州市律师协会“法智惠企”讲师团成员。",
