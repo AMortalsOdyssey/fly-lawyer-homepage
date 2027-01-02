@@ -40,9 +40,8 @@ export const GET: APIRoute = () => {
   const blocks = [
     "User-agent: *",
     "Allow: /",
-    "Disallow: /preview-7a9c/",
     "",
-    ...AI_AGENTS.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", "Disallow: /preview-7a9c/", ""]),
+    ...AI_AGENTS.flatMap((agent) => [`User-agent: ${agent}`, "Allow: /", ""]),
     `Sitemap: ${siteMeta.domain}/sitemap.xml`,
     `# LLM 索引: ${siteMeta.domain}/llms.txt`,
     `# LLM 全文索引: ${siteMeta.domain}/llms-full.txt`,
