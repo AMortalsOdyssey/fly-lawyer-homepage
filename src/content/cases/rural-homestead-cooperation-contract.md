@@ -14,7 +14,7 @@ handling:
   - "主张返还购房款及按过错比例承担利息损失"
 anonymized: "案例已作匿名化处理，仅保留争议类型和处理要点。"
 featured: true
-order: 3
+order: 4
 sourceUrl: "https://mp.weixin.qq.com/s/bkCW7G71r2fYA0koGAJi-A"
 updatedAt: 2027-01-01
 ---

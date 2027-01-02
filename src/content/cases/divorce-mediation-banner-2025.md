@@ -14,7 +14,7 @@ handling:
   - "在法院主持下协同推进调解，促成双方达成解除婚姻关系协议"
 anonymized: "案例已作匿名化处理，仅保留争议类型和处理要点。"
 featured: true
-order: 1
+order: 2
 sourceUrl: "https://mp.weixin.qq.com/s/RnQkVSpKZ4BeHb5uf77gqQ?scene=334"
 updatedAt: 2027-01-01
 ---

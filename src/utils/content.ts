@@ -14,7 +14,7 @@ export const NEWS_CATEGORIES = [
 
 export const PRACTICE_RELATIONS: Record<string, { cases: string[]; insights: string[] }> = {
   "marriage-litigation": {
-    cases: ["divorce-mediation-banner-2025"],
+    cases: ["divorce-dissipation-unequal-split-2024", "divorce-mediation-banner-2025"],
     insights: [
       "guangzhou-divorce-property-check-suihaoban-guide",
       "guangzhou-women-divorce-10-questions",
@@ -45,7 +45,7 @@ export const PRACTICE_RELATIONS: Record<string, { cases: string[]; insights: str
     ]
   },
   "private-wealth": {
-    cases: ["divorce-mediation-banner-2025", "contract-penalty-adjustment"],
+    cases: ["divorce-dissipation-unequal-split-2024", "divorce-mediation-banner-2025", "contract-penalty-adjustment"],
     insights: [
       "guangzhou-divorce-bank-transactions-marital-property",
       "guangzhou-divorce-property-check-suihaoban-guide",
