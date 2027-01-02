@@ -14,7 +14,7 @@ handling:
   - "结合合同约定主张追偿律师费"
 anonymized: "案例已作匿名化处理，仅保留争议类型和处理要点。"
 featured: true
-order: 3
+order: 4
 sourceUrl: "https://mp.weixin.qq.com/s/vsEAT4yiiGV4tmAJfw06XQ"
 updatedAt: 2027-01-01
 ---
