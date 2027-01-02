@@ -16,6 +16,7 @@ export const PRACTICE_RELATIONS: Record<string, { cases: string[]; insights: str
   "marriage-litigation": {
     cases: ["divorce-dissipation-unequal-split-2024", "divorce-mediation-banner-2025"],
     insights: [
+      "long-separation-divorce-evidence-property-risk-guide",
       "guangzhou-divorce-property-check-suihaoban-guide",
       "guangzhou-women-divorce-10-questions",
       "guangzhou-divorce-bank-transactions-marital-property",
